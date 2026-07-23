@@ -10,10 +10,10 @@ Only the latest released or default-branch revision is supported.
 If you discover a security issue, please **do not open a public issue**.
 Instead, contact the maintainer directly:
 
-- Email: abdullah.bakir.1997@gmail.com
-- GitHub: [@AbdullahBakir97](https://github.com/AbdullahBakir97)
+- Email: arpithapatel33@gmail.com
+- GitHub: [@arpithapatel33](https://github.com/arpithapatel33)
 
 You will receive an acknowledgement within a reasonable time, and a fix
 or mitigation will be coordinated before any public disclosure.
 
-_Last updated: 2026-05-04_
+_Last updated: 25-02-2026_
