@@ -42,7 +42,7 @@ Getting started with Jobs Portal is straightforward. Follow these steps to set u
 1.**Clone the Repository**: Begin by cloning the project repository:
 
 ```bash
-git clone https://github.com/AbdullahBakir97/Jobs-Portal.git
+git clone https://github.com/arpithapatel33/Jobs-Portal.git
 ```
 
 2.**Navigate to the Project Directory**: Move into the project directory:
