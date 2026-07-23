@@ -34,4 +34,4 @@ Open a discussion or issue with the `question` label.
 By participating you agree to abide by the
 [Code of Conduct](./CODE_OF_CONDUCT.md).
 
-_Last updated: 2026-05-04 — maintained by [@AbdullahBakir97](https://github.com/AbdullahBakir97)_
+_Last updated: 2026-02-25 — maintained by [@arpithapatel33](https://github.com/arpithapatel33)_
