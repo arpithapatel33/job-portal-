@@ -37,7 +37,7 @@ any behavior they deem inappropriate.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the maintainer at abdullah.bakir.1997@gmail.com.
+reported to the maintainer at arpithapatel33@gmail.com.
 
 This Code of Conduct is adapted from the
 [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1.
